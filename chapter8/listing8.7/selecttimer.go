@@ -35,6 +35,7 @@ func main() {
 
 	fmt.Printf("Waiting for message for %d seconds...\n", t)
 
+	// Will block here and resumes when one of the channels receives a message.
 	select {
 	case msg := <-messages:
 		fmt.Println("Message received:", msg)
