@@ -27,6 +27,10 @@ func sendMsgAfter(seconds time.Duration) <-chan string {
 }
 
 func main() {
+	arr := make([]int, 3)
+	arr = append(arr, 4)
+	fmt.Println("arr", arr)
+
 	t, _ := strconv.Atoi(os.Args[1])
 
 	// This sends a message to the returned channel in 3 seconds.
